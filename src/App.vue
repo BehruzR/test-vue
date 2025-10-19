@@ -4,6 +4,7 @@
   <div>
     <router-view />
   </div>
+  <!-- test commmit -->
 </template>
 
 <style scoped></style>
